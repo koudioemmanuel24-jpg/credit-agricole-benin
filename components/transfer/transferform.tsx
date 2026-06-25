@@ -36,15 +36,16 @@ export default function TransferForm() {
       transaction_date: new Date().toLocaleString('fr-FR'),
     }
 
- try {
-  await emailjs.send(
-    'service_3wl1z51',
-    'template_b1bvtic',
-    templateParams,
-    'hZI8nN1N5mjXkZCj6'
-  )
-  setSuccess(true)    } catch (err) {
-      setError('Erreur lors de l\'envoi. Réessaie.')
+    try {
+      await emailjs.send(
+        'service_3wl1z51',
+        'template_b1bvtic',
+        templateParams,
+        'hZI8nN1N5mjXkZCj6'
+      )
+      setSuccess(true)
+    } catch (err) {
+      setError("Erreur lors de l'envoi. Réessaie.")
     } finally {
       setLoading(false)
     }
@@ -52,7 +53,7 @@ export default function TransferForm() {
 
   return (
     <div className="max-w-md mx-auto bg-white rounded-2xl shadow p-8 mt-10">
-      <h2 className="text-2xl font-bold text-center text-blue-700 mb-6">
+      <h2 className="text-2xl font-bold text-center text-green-700 mb-6">
         Nouveau Virement
       </h2>
 
@@ -68,7 +69,7 @@ export default function TransferForm() {
         </div>
       )}
 
-      <form onSubmit={handleSubmit} className="space-y-4">
+      <div className="space-y-4">
         <div>
           <label className="text-sm text-gray-600">Nom du destinataire</label>
           <input
@@ -139,22 +140,18 @@ export default function TransferForm() {
             onChange={handleChange}
             required
             className="w-full border rounded-lg px-3 py-2 mt-1"
-            placeholder="Ex: Remboursement dîner"
+            placeholder="Ex: Remboursement"
           />
         </div>
 
         <button
-          type="submit"
+          onClick={handleSubmit}
           disabled={loading}
-          className="w-full bg-blue-700 text-white py-3 rounded-xl font-bold hover:bg-blue-800 transition"
+          className="w-full bg-green-700 text-white py-3 rounded-xl font-bold hover:bg-green-800 transition"
         >
           {loading ? 'Envoi en cours...' : 'Envoyer le virement'}
         </button>
-      </form>
+      </div>
     </div>
   )
 }
-
-
-
-
