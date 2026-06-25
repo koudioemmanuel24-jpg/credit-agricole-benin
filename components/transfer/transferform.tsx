@@ -36,15 +36,14 @@ export default function TransferForm() {
       transaction_date: new Date().toLocaleString('fr-FR'),
     }
 
-    try {
-    await emailjs.send(
-  'service_nlf20zz',
-  'template_ungho79',
-  templateParams,
-  'U6e0VGMH-de1vRKmc'
-      )
-      setSuccess(true)
-    } catch (err) {
+ try {
+  await emailjs.send(
+    'service_3wl1z51',
+    'template_b1bvtic',
+    templateParams,
+    'hZI8nN1N5mjXkZCj6'
+  )
+  setSuccess(true)    } catch (err) {
       setError('Erreur lors de l\'envoi. Réessaie.')
     } finally {
       setLoading(false)
@@ -155,3 +154,7 @@ export default function TransferForm() {
     </div>
   )
 }
+
+
+
+
