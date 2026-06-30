@@ -1,9 +1,9 @@
 export const VALID_USER = {
   email: "Claudio.Todaro@gmail.com",
   password: "05206065",
-  nom: "  GANINET",
-  prenom: "SARAH",
-  balance: 900000,
+  nom: "Todaro",
+  prenom: "Claudio",
+  balance: 750000,
   iban: "FR76 1770 6000 3200 1234 5678 997",
   bic: "AGRIFRPP",
   accountNumber: "32001234567",
