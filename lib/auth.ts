@@ -3,7 +3,7 @@ export const VALID_USER = {
   password: "05206065",
   nom: "  GANINET",
   prenom: "SARAH",
-  balance: 350.000,
+  balance: 900000,
   iban: "FR76 1770 6000 3200 1234 5678 997",
   bic: "AGRIFRPP",
   accountNumber: "32001234567",
